@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galla</title>
+<style>
+:root{--bg:#fbf8f1;--ink:#1d2a22;--muted:#5b6b60;--brand:#1f8a4c;--brand-ink:#ffffff;--card:#ffffff;--line:#e6e0d2;--accent:#c9861a;--soft:#eef6ef;--bubble-in:#ffffff;--bubble-out:#dcf5d6;--chat:#efe7da}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f1612;--ink:#eef3ee;--muted:#a3b2a7;--brand:#2fb36a;--brand-ink:#06120b;--card:#17211b;--line:#26342b;--accent:#f2b33d;--soft:#16261c;--bubble-in:#1f2c24;--bubble-out:#1d4a2e;--chat:#121a15}}
+:root[data-theme="dark"]{--bg:#0f1612;--ink:#eef3ee;--muted:#a3b2a7;--brand:#2fb36a;--brand-ink:#06120b;--card:#17211b;--line:#26342b;--accent:#f2b33d;--soft:#16261c;--bubble-in:#1f2c24;--bubble-out:#1d4a2e;--chat:#121a15}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn-primary{background:var(--brand);color:var(--brand-ink)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
+.mbar{display:none}
+@media (max-width:600px){
+.btn{display:block;width:100%;text-align:center}
+.mbar{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
+body{padding-bottom:76px}
+}
+</style>
+</head>
+<body>
+<header>
+<div style="max-width:1080px;margin:0 auto;padding:20px 16px 0;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<span style="font-weight:800;font-size:24px;color:var(--brand);letter-spacing:-0.5px">Galla</span>
+<a href="#price" style="font-weight:600;text-decoration:none;color:var(--brand);font-size:15px">Pricing</a>
+</div>
+<div style="max-width:1080px;margin:0 auto;padding:48px 16px 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 420px;min-width:0">
+<p style="display:inline-block;margin:0 0 18px;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--brand);font-weight:600;font-size:14px">Your remote employee · ₹5,000 a month</p>
+<h1 style="font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 18px;letter-spacing:-1px">Hire Galla. Sleep peacefully.</h1>
+<p style="font-size:19px;color:var(--muted);margin:0 0 28px;max-width:560px">Galla is your shop's remote employee on WhatsApp. It manages your operations: customers, credit, orders and follow-ups. It keeps working while you're busy at the counter, and while you sleep. Just send a voice note in Kannada, Tamil, Hindi or English.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px">
+<a class="btn btn-primary" href="#pilot">Hire Galla on WhatsApp</a>
+<a class="btn btn-ghost" href="#how">See how Galla works</a>
+</div>
+<p style="margin:0;color:var(--muted);font-size:14px">₹5,000 a month. No app, no training, no leave, no late nights for you.</p>
+</div>
+<div style="flex:1 1 320px;min-width:0;max-width:400px;margin:0 auto">
+<div style="background:var(--chat);border:1px solid var(--line);border-radius:28px;padding:16px;box-shadow:0 20px 50px rgba(0,0,0,.08)">
+<div style="display:flex;align-items:center;gap:10px;padding:4px 6px 14px;border-bottom:1px solid var(--line);margin-bottom:14px">
+<div style="width:38px;height:38px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:flex;align-items:center;justify-content:center;font-weight:800">G</div>
+<div><div style="font-weight:700">Galla</div><div style="font-size:12px;color:var(--muted)">online</div></div>
+</div>
+<div style="margin-left:auto;max-width:85%;background:var(--bubble-out);border-radius:14px 14px 4px 14px;padding:10px 12px;margin-bottom:10px;font-size:14px">🎤 0:12 · "Ramesh came for a 3-seater sofa, budget around 40k. Call him Saturday."</div>
+<div style="max-width:85%;background:var(--bubble-in);border-radius:14px 14px 14px 4px;padding:10px 12px;margin-bottom:10px;font-size:14px">Saved. Ramesh, 3-seater sofa, budget ₹40,000. I'll remind you on Saturday morning to call him.</div>
+<div style="margin-left:auto;max-width:85%;background:var(--bubble-out);border-radius:14px 14px 4px 14px;padding:10px 12px;margin-bottom:10px;font-size:14px">🎤 0:05 · "Who owes me money this week?"</div>
+<div style="max-width:85%;background:var(--bubble-in);border-radius:14px 14px 14px 4px;padding:10px 12px;margin-bottom:10px;font-size:14px">3 customers, ₹27,500 in total. Suresh owes the most, ₹15,000, since Monday. Want me to send him a polite reminder?</div>
+<div style="text-align:center;font-size:11px;color:var(--muted);margin:4px 0 10px">7:30 AM</div>
+<div style="max-width:85%;background:var(--bubble-in);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:14px">Good morning! Today: 4 follow-up calls, 2 deliveries and ₹8,000 due from Anand. Your list is ready.</div>
+</div>
+</div>
+</div>
+</header>
+
+<style>.strip span{white-space:nowrap}</style>
+<section class="strip" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)">
+<div class="wrap" style="padding:18px 16px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;color:var(--muted);font-weight:600;font-size:15px">
+<span>🎙️ Speak, don't type</span><span>🗣️ Kannada · Tamil · Hindi · English</span><span>📱 Works inside WhatsApp</span><span>📊 Your records in a simple sheet</span>
+</div>
+</section>
+
+<style>.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}.step b{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);align-items:center;justify-content:center;margin-bottom:12px}</style>
+<section id="how">
+<div class="wrap" style="padding:64px 16px">
+<h2 style="font-size:clamp(26px,4vw,38px);margin:0 0 10px;letter-spacing:-0.5px">As easy as talking to your munim</h2>
+<p style="color:var(--muted);font-size:18px;margin:0 0 32px;max-width:640px">You already run your shop on WhatsApp. Galla joins as one more contact, an employee who never forgets and never takes a day off.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3 style="margin:0 0 8px;font-size:20px">Say hi</h3><p style="margin:0;color:var(--muted)">Message Galla's number. Tell it your shop's name and your language. That's the whole setup.</p></div>
+<div class="step"><b>2</b><h3 style="margin:0 0 8px;font-size:20px">Send voice notes</h3><p style="margin:0;color:var(--muted)">Talk the way you talk. "Lakshmi paid 5,000 by UPI." "Deliver the almirah to Anand on Friday." Galla writes it down.</p></div>
+<div class="step"><b>3</b><h3 style="margin:0 0 8px;font-size:20px">Ask anything</h3><p style="margin:0;color:var(--muted)">"What did Ramesh want?" "Who should I follow up today?" Get the answer back as a voice note or text.</p></div>
+</div>
+</div>
+</section>
+
+<style>.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.feat{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}.feat h3{margin:6px 0 6px;font-size:18px}.feat p{margin:0;color:var(--muted)}.feat .ic{font-size:26px}</style>
+<section style="background:var(--soft)">
+<div class="wrap" style="padding:64px 16px">
+<h2 style="font-size:clamp(26px,4vw,38px);margin:0 0 28px;letter-spacing:-0.5px">Everything your galla needs to remember</h2>
+<div class="feats">
+<div class="feat"><div class="ic">👥</div><h3>Every customer, remembered</h3><p>Names, numbers, what they asked for and what they bought, all from your voice notes.</p></div>
+<div class="feat"><div class="ic">💰</div><h3>Credit, sorted</h3><p>Know who owes you, how much and since when. Send a polite reminder in one tap.</p></div>
+<div class="feat"><div class="ic">⏰</div><h3>Follow-ups that happen</h3><p>Galla reminds you to call back the customer who said "I'll come next week".</p></div>
+<div class="feat"><div class="ic">📦</div><h3>Orders and deliveries</h3><p>Track what's ordered, what's paid and what's still to go out.</p></div>
+<div class="feat"><div class="ic">👨‍👩‍👦</div><h3>The whole shop, together</h3><p>Add your staff or your son. Everyone talks to the same Galla, so nothing falls through.</p></div>
+<div class="feat"><div class="ic">📊</div><h3>See it in a sheet</h3><p>Galla keeps a simple Google Sheet of everything. Open it on any phone, fix a number, and Galla updates too.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding:64px 16px;display:flex;flex-wrap:wrap;gap:32px;align-items:center">
+<div style="flex:1 1 360px;min-width:0">
+<h2 style="font-size:clamp(26px,4vw,38px);margin:0 0 12px;letter-spacing:-0.5px">Made for the way Indian shops really work</h2>
+<p style="color:var(--muted);font-size:18px;margin:0 0 16px">Furniture showrooms, hardware stores, kirana shops, textile and saree shops. Busy counters where there's no time to type, and the notebook is always somewhere else.</p>
+<p style="color:var(--muted);font-size:18px;margin:0">Galla understands mixed speech too, like Kannada with English numbers, and replies in the same language you used.</p>
+</div>
+<div style="flex:1 1 300px;min-width:0;display:grid;gap:12px">
+<div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px"><strong>No app to install.</strong> <span style="color:var(--muted)">If you have WhatsApp, you have Galla.</span></div>
+<div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px"><strong>No forms, no training.</strong> <span style="color:var(--muted)">Just talk. Galla asks if something isn't clear.</span></div>
+<div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px"><strong>Your data stays yours.</strong> <span style="color:var(--muted)">Each shop's records are kept separately, and you can export them any time.</span></div>
+</div>
+</div>
+</section>
+
+<style>.day{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.slot{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}.slot .t{font-weight:800;color:var(--accent);font-size:14px;margin-bottom:6px}.slot p{margin:0;color:var(--muted)}</style>
+<section style="background:var(--soft)">
+<div class="wrap" style="padding:64px 16px">
+<h2 style="font-size:clamp(26px,4vw,38px);margin:0 0 10px;letter-spacing:-0.5px">Galla works while you're busy, and while you sleep</h2>
+<p style="color:var(--muted);font-size:18px;margin:0 0 28px;max-width:640px">You handle the customers in front of you. Galla handles everything you'd otherwise lie awake remembering.</p>
+<div class="day">
+<div class="slot"><div class="t">7:30 AM</div><p>Your day's plan arrives on WhatsApp: calls to make, deliveries due and money to collect.</p></div>
+<div class="slot"><div class="t">Rush hour</div><p>You're with customers. Speak a 10-second voice note between sales and Galla files it properly.</p></div>
+<div class="slot"><div class="t">Evening</div><p>Galla reminds you who to follow up and who still owes you, so nothing slips.</p></div>
+<div class="slot"><div class="t">While you sleep</div><p>Galla tidies the day's records, updates your sheet and prepares tomorrow's list.</p></div>
+</div>
+</div>
+</section>
+
+<section id="price">
+<div class="wrap" style="padding:64px 16px;display:flex;flex-wrap:wrap;gap:32px;align-items:center">
+<div style="flex:1 1 360px;min-width:0">
+<h2 style="font-size:clamp(26px,4vw,38px);margin:0 0 12px;letter-spacing:-0.5px">A full-time operations helper for ₹5,000 a month</h2>
+<p style="color:var(--muted);font-size:18px;margin:0">Less than a part-time accounts boy, and Galla never misses a day, never loses the notebook and never forgets a customer.</p>
+</div>
+<div style="flex:1 1 300px;min-width:0;max-width:420px;background:var(--card);border:2px solid var(--brand);border-radius:22px;padding:28px">
+<div style="font-weight:700;color:var(--brand);margin-bottom:6px">Galla, your remote employee</div>
+<div style="font-size:44px;font-weight:800;line-height:1.1">₹5,000<span style="font-size:17px;font-weight:600;color:var(--muted)"> / month</span></div>
+<ul style="padding-left:20px;margin:18px 0 22px;color:var(--muted)">
+<li>Unlimited voice notes and questions</li>
+<li>Customers, credit, orders and follow-ups</li>
+<li>Morning plan and evening reminders</li>
+<li>Your staff and family on the same Galla</li>
+<li>Your records in a Google Sheet</li>
+</ul>
+<a class="btn btn-primary" href="#pilot" style="display:block;text-align:center">Hire Galla</a>
+</div>
+</div>
+</section>
+
+<section id="pilot" style="background:var(--brand);color:var(--brand-ink)">
+<div class="wrap" style="padding:64px 16px;text-align:center">
+<h2 style="font-size:clamp(28px,5vw,44px);margin:0 0 12px;letter-spacing:-0.5px">Hire Galla today. Sleep better tonight.</h2>
+<p style="font-size:18px;margin:0 auto 28px;max-width:560px;opacity:.9">Say hi on WhatsApp. Tell Galla your shop's name, and send your first voice note. Your new employee starts right away.</p>
+<a href="#pilot" style="display:inline-block;padding:16px 28px;border-radius:999px;background:var(--brand-ink);color:var(--brand);font-weight:800;text-decoration:none;font-size:17px">Hire Galla on WhatsApp</a>
+<p style="margin:18px 0 0;font-size:14px;opacity:.85">[Placeholder: Galla's WhatsApp number and wa.me link go here once the business number is live]</p>
+</div>
+</section>
+
+<footer>
+<div class="wrap" style="padding:28px 16px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;color:var(--muted);font-size:14px">
+<span><strong style="color:var(--brand)">Galla</strong> · Your shop's remote employee, on WhatsApp</span>
+<span>Made in Bengaluru</span>
+</div>
+</footer>
+<div class="mbar"><a class="btn btn-primary" href="#pilot">Hire Galla on WhatsApp</a></div>
+</body>
+</html>
